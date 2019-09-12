@@ -24,5 +24,6 @@
 * Excel + Visio:
   * Activate addin via Options -> Addins -> COM-Addins
   * Make sure according feature folders are installed in `config.txt` (e.g. bkt_visio, bkt_excel)
+  * Alternatively: Just check the according toolbar during the setup process
 * Word + Outlook:
   * BKT framework also _prepared_ for Word and Outlook, but currently no toolbars available
