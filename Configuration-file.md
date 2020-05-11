@@ -39,6 +39,8 @@ ppt_hide_format_tab	| True, **False** 	| Show/Hide PowerPoint format tab to avoi
 ppt_activate_tab_on_new_shape   | True, **False**  | Switch to first BKT tab when new shape is created to avoid switching to format tab. [BETA]
 excel_ignore_warnings	| True, **False** 	| Do not show undo warning in when using BKT features in Excel.
 
+***
+
 The following variables are used in the overview but cannot be used in the `config.txt` file:
 
 <dl>
