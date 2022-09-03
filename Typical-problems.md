@@ -11,6 +11,12 @@
 * Register again via `installer\install.bat`
 * Check if BKT is available and active in Options -> Addins -> COM-Addins
 
+### Addin still doesn't load / is disabled
+
+* Office disables Addins that crashed before
+* Go to Options > Add-Ins > Select "Disabled Items" > Click Go > Remove BKT from dialog
+* Alternatively, open `regedit` and go to `HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\16.0\powerpoint\Resiliency\DisabledItems` and remove all entries referring to BKT.
+
 ### Import or loading errors
 
 * Delete all cache files in `resources\cache`
